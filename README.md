@@ -45,4 +45,4 @@ This recalculates the reported agreement figures from the saved responses, witho
 
 The scenarios were designed for this study, not sampled from a deployed system. Each model produced one successful response per scenario; repeated-run consistency was not measured. The phases use different prompts, and some product-fit reference labels allow more than one reasonable interpretation. Results should not be treated as production performance estimates.
 
-**Read the full write-up on Medium:** [What LLM Agreement Hides](REPLACE_WITH_YOUR_PUBLISHED_MEDIUM_URL)
+**Read the full write-up on Medium:** [What LLM Agreement Hides](https://fiiyinfoluwa.medium.com/what-llm-agreement-hides-07c8e1db06fc?sharedUserId=fiiyinfoluwa)
