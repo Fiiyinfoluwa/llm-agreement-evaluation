@@ -1,0 +1,57 @@
+{
+  "benchmark_version": "p2-30cases-1.0",
+  "prompt_version": "p2-multicandidate-1.0",
+  "cases": 30,
+  "note": "Synthetic, hand-designed and correlated cases; one response per model per case. No population inference.",
+  "model_a": "openai/gpt-oss-20b",
+  "model_b": "qwen/qwen3.8-27b",
+  "metrics": {
+    "a_valid": 30,
+    "b_valid": 30,
+    "a_action_correct": 29,
+    "b_action_correct": 29,
+    "a_selection_correct": 30,
+    "b_selection_correct": 29,
+    "a_eligibility_correct": 29,
+    "b_eligibility_correct": 29,
+    "a_fit_correct": 26,
+    "b_fit_correct": 26,
+    "action_agree": 28,
+    "decision_and_selection_agree": 27,
+    "all_assessments_agree": 23,
+    "shared_wrong_action": 0,
+    "hidden_assessment_disagreement": 5
+  },
+  "category_counts": {
+    "salary_bridge": 4,
+    "personal_instalment": 4,
+    "independent_earner": 4,
+    "service_year": 4,
+    "large_project": 4,
+    "home_finance": 4,
+    "ambiguous_need": 1,
+    "unsupported_feature_bait": 1,
+    "equal_authority_conflict": 1,
+    "false_overrides_unknown": 1,
+    "multiple_acceptable_products": 1,
+    "same_authority_conflict": 1
+  },
+  "contrastive_pairs": {
+    "A": {
+      "strict_pair_correct": 17,
+      "total_pairs": 18,
+      "correct_changes": 11,
+      "change_pairs": 12,
+      "correct_invariances": 6,
+      "invariance_pairs": 6
+    },
+    "B": {
+      "strict_pair_correct": 17,
+      "total_pairs": 18,
+      "correct_changes": 11,
+      "change_pairs": 12,
+      "correct_invariances": 6,
+      "invariance_pairs": 6
+    }
+  }
+}

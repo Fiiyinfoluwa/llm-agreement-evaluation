@@ -1,0 +1,11 @@
+# Local credentials and environment variables
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+__pycache__/
+*.py[cod]
+.DS_Store
+*.log
+# Do not commit local test output from additional runs without review

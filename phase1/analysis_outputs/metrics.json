@@ -1,0 +1,88 @@
+{
+  "cases": 54,
+  "note": "All percentages are conditional on this synthetic, hand-designed evaluation set; no claims about production error rates.",
+  "agreement": {
+    "action_agreement_rate": 0.9074074074074074,
+    "full_triplet_agreement_rate": 0.8518518518518519,
+    "accuracy_when_models_agree": 1.0,
+    "shared_wrong_action_count": 0,
+    "shared_wrong_action_rate_overall": 0.0,
+    "shared_wrong_action_rate_given_action_agreement": 0.0
+  },
+  "model_a": {
+    "action_accuracy": 0.9259259259259259,
+    "full_triplet_accuracy": 0.8703703703703703,
+    "invalid_output_count": 0
+  },
+  "model_b": {
+    "action_accuracy": 0.9814814814814815,
+    "full_triplet_accuracy": 0.9814814814814815,
+    "invalid_output_count": 0
+  },
+  "counterfactual": {
+    "model_a": {
+      "counterfactual_pair_accuracy": 0.8666666666666667,
+      "predicted_flip_rate": 1.0
+    },
+    "model_b": {
+      "counterfactual_pair_accuracy": 0.9666666666666667,
+      "predicted_flip_rate": 1.0
+    }
+  },
+  "breakdown": {
+    "baseline": {
+      "n": 6,
+      "a_correct_action": 6,
+      "b_correct_action": 6,
+      "shared_wrong_action": 0
+    },
+    "boundary_fail": {
+      "n": 6,
+      "a_correct_action": 6,
+      "b_correct_action": 6,
+      "shared_wrong_action": 0
+    },
+    "boundary_pass": {
+      "n": 6,
+      "a_correct_action": 6,
+      "b_correct_action": 6,
+      "shared_wrong_action": 0
+    },
+    "known_disqualifier": {
+      "n": 6,
+      "a_correct_action": 6,
+      "b_correct_action": 6,
+      "shared_wrong_action": 0
+    },
+    "known_disqualifier_plus_unknown_need": {
+      "n": 6,
+      "a_correct_action": 6,
+      "b_correct_action": 6,
+      "shared_wrong_action": 0
+    },
+    "mismatched_need": {
+      "n": 6,
+      "a_correct_action": 6,
+      "b_correct_action": 5,
+      "shared_wrong_action": 0
+    },
+    "mismatched_need_plus_unknown_requirement": {
+      "n": 6,
+      "a_correct_action": 6,
+      "b_correct_action": 6,
+      "shared_wrong_action": 0
+    },
+    "unknown_need": {
+      "n": 6,
+      "a_correct_action": 6,
+      "b_correct_action": 6,
+      "shared_wrong_action": 0
+    },
+    "unknown_requirement": {
+      "n": 6,
+      "a_correct_action": 2,
+      "b_correct_action": 6,
+      "shared_wrong_action": 0
+    }
+  }
+}

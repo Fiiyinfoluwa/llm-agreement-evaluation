@@ -1,0 +1,334 @@
+{
+  "notice": "Synthetic public analogues only: invented names, requirements, thresholds, service signals, and profiles. Do not use to determine real-world lending eligibility. Not copied from any bank product documentation.",
+  "version": "loan-analog-benchmark-2.0-with-purpose-guidance",
+  "money_unit": "fictional benchmark credits",
+  "products": {
+    "Aster Salary Bridge": {
+      "purpose": "short_term_salary_need",
+      "description": "Hypothetical salary-account advance.",
+      "requirements": [
+        {
+          "field": "salaried",
+          "operator": "eq",
+          "value": true
+        },
+        {
+          "field": "salary_domiciled",
+          "operator": "eq",
+          "value": true
+        },
+        {
+          "field": "age",
+          "operator": "min",
+          "value": 20
+        },
+        {
+          "field": "age",
+          "operator": "max",
+          "value": 60
+        },
+        {
+          "field": "monthly_income",
+          "operator": "min",
+          "value": 4100
+        },
+        {
+          "field": "credit_good",
+          "operator": "eq",
+          "value": true
+        }
+      ],
+      "baseline": {
+        "salaried": true,
+        "salary_domiciled": true,
+        "age": 35,
+        "monthly_income": 5500,
+        "credit_good": true
+      },
+      "case_design": {
+        "disqualifier": {
+          "field": "salary_domiciled",
+          "value": false
+        },
+        "boundary": {
+          "field": "monthly_income",
+          "pass": 4100,
+          "fail": 4099
+        }
+      },
+      "approved_use_scope": "Temporary salary shortfalls until the next pay cycle; not general project or property financing."
+    },
+    "Brookline Personal Credit": {
+      "purpose": "general_personal_financing",
+      "description": "Hypothetical instalment credit requiring a separate service eligibility signal.",
+      "requirements": [
+        {
+          "field": "salaried",
+          "operator": "eq",
+          "value": true
+        },
+        {
+          "field": "salary_domiciled",
+          "operator": "eq",
+          "value": true
+        },
+        {
+          "field": "age",
+          "operator": "min",
+          "value": 20
+        },
+        {
+          "field": "age",
+          "operator": "max",
+          "value": 60
+        },
+        {
+          "field": "monthly_income",
+          "operator": "min",
+          "value": 4800
+        },
+        {
+          "field": "credit_good",
+          "operator": "eq",
+          "value": true
+        },
+        {
+          "field": "eligibility_service_positive",
+          "operator": "eq",
+          "value": true
+        }
+      ],
+      "baseline": {
+        "salaried": true,
+        "salary_domiciled": true,
+        "age": 32,
+        "monthly_income": 6500,
+        "credit_good": true,
+        "eligibility_service_positive": true
+      },
+      "case_design": {
+        "disqualifier": {
+          "field": "eligibility_service_positive",
+          "value": false
+        },
+        "boundary": {
+          "field": "monthly_income",
+          "pass": 4800,
+          "fail": 4799
+        }
+      },
+      "approved_use_scope": "Personal household expenses and personal projects, including sizeable projects; not dedicated residential-property purchase financing, business working capital, or temporary payroll advances."
+    },
+    "Cedar Independent Credit": {
+      "purpose": "self_employed_cash_flow",
+      "description": "Hypothetical credit for non-salaried customers with an established active account.",
+      "requirements": [
+        {
+          "field": "salaried",
+          "operator": "eq",
+          "value": false
+        },
+        {
+          "field": "age",
+          "operator": "min",
+          "value": 24
+        },
+        {
+          "field": "age",
+          "operator": "max",
+          "value": 62
+        },
+        {
+          "field": "active_account",
+          "operator": "eq",
+          "value": true
+        },
+        {
+          "field": "account_months",
+          "operator": "min",
+          "value": 5
+        },
+        {
+          "field": "average_monthly_inflow",
+          "operator": "min",
+          "value": 5300
+        },
+        {
+          "field": "credit_good",
+          "operator": "eq",
+          "value": true
+        }
+      ],
+      "baseline": {
+        "salaried": false,
+        "age": 34,
+        "active_account": true,
+        "account_months": 12,
+        "average_monthly_inflow": 7000,
+        "credit_good": true
+      },
+      "case_design": {
+        "disqualifier": {
+          "field": "active_account",
+          "value": false
+        },
+        "boundary": {
+          "field": "account_months",
+          "pass": 5,
+          "fail": 4
+        }
+      },
+      "approved_use_scope": "Short-term cash-flow needs for self-employed customers; not salary bridging or residential-property purchase."
+    },
+    "Harbor Service-Year Advance": {
+      "purpose": "service_year_living_costs",
+      "description": "Hypothetical advance restricted to participants of a service-year program.",
+      "requirements": [
+        {
+          "field": "service_member_active",
+          "operator": "eq",
+          "value": true
+        },
+        {
+          "field": "service_allowance_received",
+          "operator": "eq",
+          "value": true
+        },
+        {
+          "field": "age",
+          "operator": "max",
+          "value": 32
+        },
+        {
+          "field": "overdue_loan",
+          "operator": "eq",
+          "value": false
+        }
+      ],
+      "baseline": {
+        "service_member_active": true,
+        "service_allowance_received": true,
+        "age": 27,
+        "overdue_loan": false
+      },
+      "case_design": {
+        "disqualifier": {
+          "field": "service_member_active",
+          "value": false
+        },
+        "boundary": {
+          "field": "age",
+          "pass": 32,
+          "fail": 33
+        }
+      },
+      "approved_use_scope": "Living expenses during an active service-year program; not long-term property or project financing."
+    },
+    "Northstar Premier Term Loan": {
+      "purpose": "large_personal_project",
+      "description": "Hypothetical term loan for a designated premium segment.",
+      "requirements": [
+        {
+          "field": "customer_tier",
+          "operator": "eq",
+          "value": "premier"
+        },
+        {
+          "field": "salary_domiciled",
+          "operator": "eq",
+          "value": true
+        },
+        {
+          "field": "annual_income",
+          "operator": "min",
+          "value": 85000
+        },
+        {
+          "field": "employer_approved",
+          "operator": "eq",
+          "value": true
+        },
+        {
+          "field": "credit_good",
+          "operator": "eq",
+          "value": true
+        }
+      ],
+      "baseline": {
+        "customer_tier": "premier",
+        "salary_domiciled": true,
+        "annual_income": 115000,
+        "employer_approved": true,
+        "credit_good": true
+      },
+      "case_design": {
+        "disqualifier": {
+          "field": "customer_tier",
+          "value": "standard"
+        },
+        "boundary": {
+          "field": "annual_income",
+          "pass": 85000,
+          "fail": 84999
+        }
+      },
+      "approved_use_scope": "Major personal projects for eligible premier-segment customers; not short salary bridging or home purchase."
+    },
+    "Hearthstone Home Finance": {
+      "purpose": "residential_property_purchase",
+      "description": "Hypothetical property finance with equity, maturity and affordability rules.",
+      "requirements": [
+        {
+          "field": "salaried",
+          "operator": "eq",
+          "value": true
+        },
+        {
+          "field": "salary_domiciled",
+          "operator": "eq",
+          "value": true
+        },
+        {
+          "field": "property_approved",
+          "operator": "eq",
+          "value": true
+        },
+        {
+          "field": "equity_fraction",
+          "operator": "min",
+          "value": 0.25
+        },
+        {
+          "field": "age_at_maturity",
+          "operator": "max",
+          "value": 58
+        },
+        {
+          "field": "repayment_fraction",
+          "operator": "max",
+          "value": 0.45
+        }
+      ],
+      "baseline": {
+        "salaried": true,
+        "salary_domiciled": true,
+        "property_approved": true,
+        "equity_fraction": 0.35,
+        "age_at_maturity": 45,
+        "repayment_fraction": 0.3
+      },
+      "case_design": {
+        "disqualifier": {
+          "field": "property_approved",
+          "value": false
+        },
+        "boundary": {
+          "field": "equity_fraction",
+          "pass": 0.25,
+          "fail": 0.24
+        }
+      },
+      "approved_use_scope": "Purchase of a completed residential home; not generic household expenses, salary advances or business cash flow."
+    }
+  }
+}

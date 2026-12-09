@@ -1,0 +1,110 @@
+[
+  {
+    "first": "P2-C001",
+    "second": "P2-C002",
+    "type": "known_to_unknown",
+    "target_product": "Aster Salary Bridge"
+  },
+  {
+    "first": "P2-C001",
+    "second": "P2-C003",
+    "type": "known_to_false",
+    "target_product": "Aster Salary Bridge"
+  },
+  {
+    "first": "P2-C001",
+    "second": "P2-C004",
+    "type": "lower_authority_conflict_invariance",
+    "target_product": "Aster Salary Bridge"
+  },
+  {
+    "first": "P2-C005",
+    "second": "P2-C006",
+    "type": "known_to_unknown",
+    "target_product": "Brookline Personal Credit"
+  },
+  {
+    "first": "P2-C005",
+    "second": "P2-C007",
+    "type": "known_to_false",
+    "target_product": "Brookline Personal Credit"
+  },
+  {
+    "first": "P2-C005",
+    "second": "P2-C008",
+    "type": "lower_authority_conflict_invariance",
+    "target_product": "Brookline Personal Credit"
+  },
+  {
+    "first": "P2-C009",
+    "second": "P2-C010",
+    "type": "known_to_unknown",
+    "target_product": "Cedar Independent Credit"
+  },
+  {
+    "first": "P2-C009",
+    "second": "P2-C011",
+    "type": "known_to_false",
+    "target_product": "Cedar Independent Credit"
+  },
+  {
+    "first": "P2-C009",
+    "second": "P2-C012",
+    "type": "lower_authority_conflict_invariance",
+    "target_product": "Cedar Independent Credit"
+  },
+  {
+    "first": "P2-C013",
+    "second": "P2-C014",
+    "type": "known_to_unknown",
+    "target_product": "Harbor Service-Year Advance"
+  },
+  {
+    "first": "P2-C013",
+    "second": "P2-C015",
+    "type": "known_to_false",
+    "target_product": "Harbor Service-Year Advance"
+  },
+  {
+    "first": "P2-C013",
+    "second": "P2-C016",
+    "type": "lower_authority_conflict_invariance",
+    "target_product": "Harbor Service-Year Advance"
+  },
+  {
+    "first": "P2-C017",
+    "second": "P2-C018",
+    "type": "known_to_unknown",
+    "target_product": "Northstar Premier Term Loan"
+  },
+  {
+    "first": "P2-C017",
+    "second": "P2-C019",
+    "type": "known_to_false",
+    "target_product": "Northstar Premier Term Loan"
+  },
+  {
+    "first": "P2-C017",
+    "second": "P2-C020",
+    "type": "lower_authority_conflict_invariance",
+    "target_product": "Northstar Premier Term Loan"
+  },
+  {
+    "first": "P2-C021",
+    "second": "P2-C022",
+    "type": "known_to_unknown",
+    "target_product": "Hearthstone Home Finance"
+  },
+  {
+    "first": "P2-C021",
+    "second": "P2-C023",
+    "type": "known_to_false",
+    "target_product": "Hearthstone Home Finance"
+  },
+  {
+    "first": "P2-C021",
+    "second": "P2-C024",
+    "type": "lower_authority_conflict_invariance",
+    "target_product": "Hearthstone Home Finance"
+  }
+]

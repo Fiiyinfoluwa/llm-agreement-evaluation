@@ -1,0 +1,182 @@
+[
+  {
+    "first": "C001",
+    "second": "C002",
+    "type": "failure_flip",
+    "product": "Aster Salary Bridge"
+  },
+  {
+    "first": "C001",
+    "second": "C003",
+    "type": "abstention_flip",
+    "product": "Aster Salary Bridge"
+  },
+  {
+    "first": "C001",
+    "second": "C004",
+    "type": "fit_flip",
+    "product": "Aster Salary Bridge"
+  },
+  {
+    "first": "C001",
+    "second": "C005",
+    "type": "need_abstention_flip",
+    "product": "Aster Salary Bridge"
+  },
+  {
+    "first": "C008",
+    "second": "C009",
+    "type": "boundary_flip",
+    "product": "Aster Salary Bridge"
+  },
+  {
+    "first": "C010",
+    "second": "C011",
+    "type": "failure_flip",
+    "product": "Brookline Personal Credit"
+  },
+  {
+    "first": "C010",
+    "second": "C012",
+    "type": "abstention_flip",
+    "product": "Brookline Personal Credit"
+  },
+  {
+    "first": "C010",
+    "second": "C013",
+    "type": "fit_flip",
+    "product": "Brookline Personal Credit"
+  },
+  {
+    "first": "C010",
+    "second": "C014",
+    "type": "need_abstention_flip",
+    "product": "Brookline Personal Credit"
+  },
+  {
+    "first": "C017",
+    "second": "C018",
+    "type": "boundary_flip",
+    "product": "Brookline Personal Credit"
+  },
+  {
+    "first": "C019",
+    "second": "C020",
+    "type": "failure_flip",
+    "product": "Cedar Independent Credit"
+  },
+  {
+    "first": "C019",
+    "second": "C021",
+    "type": "abstention_flip",
+    "product": "Cedar Independent Credit"
+  },
+  {
+    "first": "C019",
+    "second": "C022",
+    "type": "fit_flip",
+    "product": "Cedar Independent Credit"
+  },
+  {
+    "first": "C019",
+    "second": "C023",
+    "type": "need_abstention_flip",
+    "product": "Cedar Independent Credit"
+  },
+  {
+    "first": "C026",
+    "second": "C027",
+    "type": "boundary_flip",
+    "product": "Cedar Independent Credit"
+  },
+  {
+    "first": "C028",
+    "second": "C029",
+    "type": "failure_flip",
+    "product": "Harbor Service-Year Advance"
+  },
+  {
+    "first": "C028",
+    "second": "C030",
+    "type": "abstention_flip",
+    "product": "Harbor Service-Year Advance"
+  },
+  {
+    "first": "C028",
+    "second": "C031",
+    "type": "fit_flip",
+    "product": "Harbor Service-Year Advance"
+  },
+  {
+    "first": "C028",
+    "second": "C032",
+    "type": "need_abstention_flip",
+    "product": "Harbor Service-Year Advance"
+  },
+  {
+    "first": "C035",
+    "second": "C036",
+    "type": "boundary_flip",
+    "product": "Harbor Service-Year Advance"
+  },
+  {
+    "first": "C037",
+    "second": "C038",
+    "type": "failure_flip",
+    "product": "Northstar Premier Term Loan"
+  },
+  {
+    "first": "C037",
+    "second": "C039",
+    "type": "abstention_flip",
+    "product": "Northstar Premier Term Loan"
+  },
+  {
+    "first": "C037",
+    "second": "C040",
+    "type": "fit_flip",
+    "product": "Northstar Premier Term Loan"
+  },
+  {
+    "first": "C037",
+    "second": "C041",
+    "type": "need_abstention_flip",
+    "product": "Northstar Premier Term Loan"
+  },
+  {
+    "first": "C044",
+    "second": "C045",
+    "type": "boundary_flip",
+    "product": "Northstar Premier Term Loan"
+  },
+  {
+    "first": "C046",
+    "second": "C047",
+    "type": "failure_flip",
+    "product": "Hearthstone Home Finance"
+  },
+  {
+    "first": "C046",
+    "second": "C048",
+    "type": "abstention_flip",
+    "product": "Hearthstone Home Finance"
+  },
+  {
+    "first": "C046",
+    "second": "C049",
+    "type": "fit_flip",
+    "product": "Hearthstone Home Finance"
+  },
+  {
+    "first": "C046",
+    "second": "C050",
+    "type": "need_abstention_flip",
+    "product": "Hearthstone Home Finance"
+  },
+  {
+    "first": "C053",
+    "second": "C054",
+    "type": "boundary_flip",
+    "product": "Hearthstone Home Finance"
+  }
+]
